@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChoiceVishwa | Admission Counselling Services</title>
+  <meta name="description" content="Expert admission counselling for MHT-CET, JoSAA/JEE, B.Pharm, B.Arch and MBA CET.">
+  <!-- If JavaScript fails, nothing may stay hidden: the "js" class is what enables the hidden-until-scrolled state. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Source Serif 4 for headings and prices (trustworthy, academic); Public Sans for body and UI (very legible). -->
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <img src="logo.png" alt="ChoiceVishwa" class="loader__logo" width="181" height="59">
+    <div class="loader__bar" aria-hidden="true"><span></span></div>
+    <span class="visually-hidden">Loading page</span>
+  </div>
+
+  <a class="skip-link" href="#services">Skip to services</a>
+
+  <!-- NAVBAR: sticky, logo far left, links far right (ms-auto). Bootstrap's collapse gives an accessible mobile menu. -->
+  <header>
+    <nav class="navbar navbar-expand-md sticky-top site-nav" id="siteNav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home"><img src="logo.png" alt="ChoiceVishwa home" height="44" width="135"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto gap-md-2">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO: centred and compact. The student's next step (services) must be visible without scrolling far.
+         The single quote lives here. -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="container text-center" data-reveal="up">
+        <h1 id="heroTitle">Secure your college future with guidance you can trust</h1>
+        <p class="hero__lead">Choosing a college is a big decision. ChoiceVishwa walks you through every counselling round, so you pick the right course and college with confidence.</p>
+        <a href="#services" class="btn btn-cv btn-lg">Explore services</a>
+        <figure class="quote"><blockquote><p>Your Admission, Our Expertise!</p></blockquote></figure>
+      </div>
+    </section>
+
+    <!-- SERVICES: with many services, stacked cards make the page endless. Instead, a service picker (tabs)
+         selects one service, and only that service's two plans are shown. The page keeps a constant height
+         however many services exist. Services are defined as data in script.js, so adding one needs no HTML. -->
+    <section class="section section--sky" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <h2 id="servicesTitle" class="text-center" data-reveal="up">Our counselling services</h2>
+        <div class="picker" id="serviceTabs" role="tablist" aria-label="Choose a counselling service" data-reveal="up"></div>
+        <div class="plans" id="planPanel" role="tabpanel" tabindex="0" data-reveal="up"></div>
+        <noscript><p class="text-center mt-4">Please enable JavaScript to view plans, or write to <a href="mailto:support@choicevishwa.com">support@choicevishwa.com</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS: reuses the earlier journey copy, moved out of the hero into a light horizontal strip.
+         An ordered list is correct because this content is a true sequence. -->
+    <section class="section" id="about" aria-labelledby="howTitle">
+      <div class="container">
+        <h2 id="howTitle" class="text-center" data-reveal="up">How counselling works with us</h2>
+        <ol class="steps">
+          <li data-reveal="up" style="--d:0ms"><strong>Enroll online</strong><span>Register and share your rank details.</span></li>
+          <li data-reveal="up" style="--d:100ms"><strong>Get your college list</strong><span>Receive a personalised, rank-based shortlist.</span></li>
+          <li data-reveal="up" style="--d:200ms"><strong>Fill your option form</strong><span>We guide you through each round.</span></li>
+          <li data-reveal="up" style="--d:300ms"><strong>Confirm your seat</strong><span>Complete documents and admission steps.</span></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: contact details and social URLs are placeholders. id="contact" is the target of the nav link. -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-5">
+          <h2 class="footer__title">ChoiceVishwa</h2>
+          <p class="footer__text">Admission counselling for students who want clear answers and confident choices.</p>
+          <div class="social" aria-label="Social media">
+            <a href="https://www.youtube.com/@ChoiceVishwa" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/choicevishwa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4">
+          <h2 class="footer__title">Support</h2>
+          <ul class="footer__list">
+            <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:support@choicevishwa.com">support@choicevishwa.com</a></li>
+            <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+910000000000">+91 00000 00000</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <h2 class="footer__title">Legal</h2>
+          <ul class="footer__list">
+            <li><a href="https://www.choicevishwa.com/terms">Terms &amp; Conditions</a></li>
+            <li><a href="https://www.choicevishwa.com/privacy-policy">Privacy Policy</a></li>
+            <li><a href="https://www.choicevishwa.com/refund-policy">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; <span id="year">2026</span> ChoiceVishwa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
